@@ -40,7 +40,7 @@ spec:
                     requests:
                       storage: 10Gi
   destination:
-    server: https://grafana.local
+    server: https://kubernetes.default.svc
     namespace: monitoring
   syncPolicy:
     automated:
