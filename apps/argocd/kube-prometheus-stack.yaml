@@ -28,11 +28,12 @@ spec:
             storageSpec:
               volumeClaimTemplate:
                 spec:
-                  storageClassName: longhorn
+                  storageClassName: local-path
                   resources:
                     requests:
                       storage: 10Gi
         alertmanager:
+          enabled: false
           alertmanagerSpec:
             storage:
               volumeClaimTemplate:
