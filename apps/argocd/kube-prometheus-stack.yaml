@@ -41,6 +41,9 @@ spec:
                   resources:
                     requests:
                       storage: 10Gi
+        crds:
+          upgradeJob:
+            enabled: true
   destination:
     server: https://kubernetes.default.svc
     namespace: monitoring
