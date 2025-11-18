@@ -34,14 +34,6 @@ spec:
                       storage: 10Gi
         alertmanager:
           enabled: false
-          alertmanagerSpec:
-            storage:
-              volumeClaimTemplate:
-                spec:
-                  storageClassName: local-path
-                  resources:
-                    requests:
-                      storage: 10Gi
         crds:
           upgradeJob:
             enabled: true
