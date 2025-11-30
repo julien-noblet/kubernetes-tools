@@ -25,6 +25,7 @@ spec:
             size: 10Gi
         prometheus:
           prometheusSpec:
+            retentionSize: 10GB
             storageSpec:
               volumeClaimTemplate:
                 spec:
